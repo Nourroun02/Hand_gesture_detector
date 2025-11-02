@@ -7,10 +7,10 @@ A real-time hand gesture detection application that uses OpenCV and MediaPipe to
 - **Real-time hand detection** using MediaPipe
 - **Visual effects** based on finger count:
   - **0 fingers** → Normal camera view
-  - **1 finger** → Blur filter (auto-screenshot when entering)
-  - **2 fingers** → Warm color tint filter (auto-screenshot when entering)
-  - **3 fingers** → Grayscale filter (auto-screenshot when entering)
-  - **4 fingers** → Cartoon/sketch effect (auto-screenshot when entering)
+  - **1 finger** → Blur filter
+  - **2 fingers** → Warm color tint filter 
+  - **3 fingers** → Grayscale
+  - **4 fingers** → Cartoon/sketch 
   - **5 fingers** → Capture screenshot while on a filter
 - **Smart screenshot**: Automatically captures when entering any filter
 - **Smooth transitions** with frame stabilization to avoid flickering
